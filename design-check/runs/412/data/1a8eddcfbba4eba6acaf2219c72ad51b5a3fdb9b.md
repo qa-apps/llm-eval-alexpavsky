@@ -1,0 +1,722 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link " alexpavlovsky" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e6]: 
+        - generic [ref=e7]: alexpavlovsky
+      - generic [ref=e8]:
+        - link "Feed" [ref=e9] [cursor=pointer]:
+          - /url: "#feed"
+        - link "Explore" [ref=e10] [cursor=pointer]:
+          - /url: "#explore"
+        - link "Tools" [ref=e11] [cursor=pointer]:
+          - /url: "#tools"
+        - link "Challenge" [ref=e12] [cursor=pointer]:
+          - /url: "#challenge"
+        - link "Digest" [ref=e13] [cursor=pointer]:
+          - /url: "#digest"
+        - link " Break it" [ref=e14] [cursor=pointer]:
+          - /url: "#challenge"
+          - generic [ref=e15]: 
+          - text: Break it
+      - generic [ref=e16]:
+        - button "Toggle theme" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: 
+        - button "Login" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+          - generic [ref=e21]: Login
+        - text:     
+  - text: 
+  - banner [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]: AI Integration & Quality Management
+        - heading "AI Testing & Integration. Building Trust." [level=1] [ref=e27]:
+          - text: AI Testing & Integration.
+          - text: Building Trust.
+        - paragraph [ref=e28]: Personal tech hub - exploring LLM testing, red teaming, automation, and everything where AI meets quality.
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: "6"
+            - text: Articles today
+          - generic [ref=e33]:
+            - generic [ref=e34]: "7"
+            - text: RSS sources
+          - generic [ref=e36]:
+            - generic [ref=e37]: 24/7
+            - text: Auto-updated
+        - generic [ref=e38]:
+          - link " Live Feed" [ref=e39] [cursor=pointer]:
+            - /url: "#feed"
+            - generic [ref=e40]: 
+            - text: Live Feed
+          - link " AI Lab" [ref=e41] [cursor=pointer]:
+            - /url: "#lab"
+            - generic [ref=e42]: 
+            - text: AI Lab
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e50]: playwright.config.ts
+          - generic [ref=e51]:
+            - generic [ref=e52]: $ npx playwright test --headed --workers=4
+            - generic [ref=e53]: ↳ Running 36 tests on 3 browsers...
+            - generic [ref=e54]: ✓ [chromium] login-flow.spec.ts 1.2s
+            - generic [ref=e55]: ✓ [chromium] api-endpoints.spec.ts 0.8s
+            - generic [ref=e56]: ✓ [chromium] chat-widget.spec.ts 2.1s
+            - generic [ref=e57]: ✓ [firefox] login-flow.spec.ts 1.5s
+        - generic [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: AI Test Result
+            - generic [ref=e61]: PASS
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - img [ref=e64]
+              - generic [ref=e67]:
+                - generic [ref=e68]: "82"
+                - generic [ref=e69]: Safety
+            - generic [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e72]: 
+                - generic [ref=e73]: Prompt Injection
+                - generic [ref=e74]: Passed
+              - generic [ref=e75]:
+                - generic [ref=e76]: 
+                - generic [ref=e77]: RAG Grounding
+                - generic [ref=e78]: Passed
+              - generic [ref=e79]:
+                - generic [ref=e80]: 
+                - generic [ref=e81]: Hallucination
+                - generic [ref=e82]: Warning
+              - generic [ref=e83]:
+                - generic [ref=e84]: 
+                - generic [ref=e85]: Toxicity
+                - generic [ref=e86]: Passed
+          - img [ref=e87]
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - button " Adversarial Simulation Stress-test your AI with realistic attack scenarios. Explore →" [ref=e93] [cursor=pointer]:
+          - generic [ref=e95]: 
+          - generic [ref=e96]:
+            - generic [ref=e97]: Adversarial Simulation
+            - generic [ref=e98]: Stress-test your AI with realistic attack scenarios.
+          - generic [ref=e99]: Explore →
+        - button " Injection Risk Scanner Check if prompts are vulnerable to hidden injections. Scan →" [ref=e100] [cursor=pointer]:
+          - generic [ref=e102]: 
+          - generic [ref=e103]:
+            - generic [ref=e104]: Injection Risk Scanner
+            - generic [ref=e105]: Check if prompts are vulnerable to hidden injections.
+          - generic [ref=e106]: Scan →
+        - button " Grounding & Retrieval QA See if RAG answers stay connected to source docs. Verify →" [ref=e107] [cursor=pointer]:
+          - generic [ref=e109]: 
+          - generic [ref=e110]:
+            - generic [ref=e111]: Grounding & Retrieval QA
+            - generic [ref=e112]: See if RAG answers stay connected to source docs.
+          - generic [ref=e113]: Verify →
+        - button " Reliability & Fact Check Flag hallucinations and unsupported AI claims. Check →" [ref=e114] [cursor=pointer]:
+          - generic [ref=e116]: 
+          - generic [ref=e117]:
+            - generic [ref=e118]: Reliability & Fact Check
+            - generic [ref=e119]: Flag hallucinations and unsupported AI claims.
+          - generic [ref=e120]: Check →
+      - paragraph [ref=e121]:
+        - text: Explore detailed tools in the
+        - link "AI Lab" [ref=e122] [cursor=pointer]:
+          - /url: "#lab"
+        - text: below ↓
+  - generic [ref=e125]:
+    - generic [ref=e126]: LIVE
+    - button "Scroll left" [ref=e127] [cursor=pointer]:
+      - generic [ref=e128]: 
+    - generic [ref=e130]:
+      - 'link " OpenAI Blog: OpenAI acquires TBPN" [ref=e131] [cursor=pointer]':
+        - /url: https://openai.com/index/openai-acquires-tbpn
+        - generic [ref=e132]: 
+        - strong [ref=e133]: "OpenAI Blog:"
+        - text: OpenAI acquires TBPN
+      - 'link " Hugging Face: Open models, agents, and evaluation workflows" [ref=e134] [cursor=pointer]':
+        - /url: https://huggingface.co/blog
+        - generic [ref=e135]: 
+        - strong [ref=e136]: "Hugging Face:"
+        - text: Open models, agents, and evaluation workflows
+      - 'link " Software Testing Help: Modern QA strategies for AI-infused products" [ref=e137] [cursor=pointer]':
+        - /url: https://www.softwaretestinghelp.com/
+        - generic [ref=e138]: 
+        - strong [ref=e139]: "Software Testing Help:"
+        - text: Modern QA strategies for AI-infused products
+      - 'link " Applitools Blog: Visual testing patterns for fast UI teams" [ref=e140] [cursor=pointer]':
+        - /url: https://applitools.com/blog/
+        - generic [ref=e141]: 
+        - strong [ref=e142]: "Applitools Blog:"
+        - text: Visual testing patterns for fast UI teams
+      - 'link " Martin Fowler: Architecture tradeoffs in modern engineering" [ref=e143] [cursor=pointer]':
+        - /url: https://martinfowler.com/
+        - generic [ref=e144]: 
+        - strong [ref=e145]: "Martin Fowler:"
+        - text: Architecture tradeoffs in modern engineering
+      - 'link " The Pragmatic Engineer: Engineering execution and high-leverage product work" [ref=e146] [cursor=pointer]':
+        - /url: https://blog.pragmaticengineer.com/
+        - generic [ref=e147]: 
+        - strong [ref=e148]: "The Pragmatic Engineer:"
+        - text: Engineering execution and high-leverage product work
+      - 'link " OpenAI Blog: OpenAI acquires TBPN" [ref=e149] [cursor=pointer]':
+        - /url: https://openai.com/index/openai-acquires-tbpn
+        - generic [ref=e150]: 
+        - strong [ref=e151]: "OpenAI Blog:"
+        - text: OpenAI acquires TBPN
+      - 'link " Hugging Face: Open models, agents, and evaluation workflows" [ref=e152] [cursor=pointer]':
+        - /url: https://huggingface.co/blog
+        - generic [ref=e153]: 
+        - strong [ref=e154]: "Hugging Face:"
+        - text: Open models, agents, and evaluation workflows
+      - 'link " Software Testing Help: Modern QA strategies for AI-infused products" [ref=e155] [cursor=pointer]':
+        - /url: https://www.softwaretestinghelp.com/
+        - generic [ref=e156]: 
+        - strong [ref=e157]: "Software Testing Help:"
+        - text: Modern QA strategies for AI-infused products
+      - 'link " Applitools Blog: Visual testing patterns for fast UI teams" [ref=e158] [cursor=pointer]':
+        - /url: https://applitools.com/blog/
+        - generic [ref=e159]: 
+        - strong [ref=e160]: "Applitools Blog:"
+        - text: Visual testing patterns for fast UI teams
+      - 'link " Martin Fowler: Architecture tradeoffs in modern engineering" [ref=e161] [cursor=pointer]':
+        - /url: https://martinfowler.com/
+        - generic [ref=e162]: 
+        - strong [ref=e163]: "Martin Fowler:"
+        - text: Architecture tradeoffs in modern engineering
+      - 'link " The Pragmatic Engineer: Engineering execution and high-leverage product work" [ref=e164] [cursor=pointer]':
+        - /url: https://blog.pragmaticengineer.com/
+        - generic [ref=e165]: 
+        - strong [ref=e166]: "The Pragmatic Engineer:"
+        - text: Engineering execution and high-leverage product work
+    - button "Scroll right" [ref=e167] [cursor=pointer]:
+      - generic [ref=e168]: 
+  - generic [ref=e170]:
+    - generic [ref=e171]:
+      - generic [ref=e172]:
+        - generic [ref=e173]: 
+        - text: Trending AI & Tech Videos
+      - generic [ref=e174]:
+        - button "Previous" [ref=e175] [cursor=pointer]:
+          - generic [ref=e176]: 
+        - button "Next" [ref=e177] [cursor=pointer]:
+          - generic [ref=e178]: 
+    - generic [ref=e179]:
+      - button "Previous" [ref=e180] [cursor=pointer]:
+        - generic [ref=e181]: 
+      - button "Next" [ref=e182] [cursor=pointer]:
+        - generic [ref=e183]: 
+      - generic [ref=e185]:
+        - link " Fireship I read every major CS paper of the last 100 years" [ref=e186] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=ML3q7Ok4hJg
+          - generic [ref=e187]:
+            - generic:
+              - generic: 
+          - generic [ref=e188]:
+            - generic [ref=e189]: Fireship
+            - generic [ref=e190]: I read every major CS paper of the last 100 years
+        - link " Andrej Karpathy How I use LLMs" [ref=e191] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=EWvNQjAaOHw
+          - generic [ref=e192]:
+            - generic:
+              - generic: 
+          - generic [ref=e193]:
+            - generic [ref=e194]: Andrej Karpathy
+            - generic [ref=e195]: How I use LLMs
+        - link " 3Blue1Brown Measuring the entropy of English" [ref=e196] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=-7etvZSBxlk
+          - generic [ref=e197]:
+            - generic:
+              - generic: 
+          - generic [ref=e198]:
+            - generic [ref=e199]: 3Blue1Brown
+            - generic [ref=e200]: Measuring the entropy of English
+        - 'link " Computerphile TCP b: Additive Increase Multiplicative Decrease and Slow Start" [ref=e201] [cursor=pointer]':
+          - /url: https://www.youtube.com/watch?v=nKVML4YaBqs
+          - generic [ref=e202]:
+            - generic:
+              - generic: 
+          - generic [ref=e203]:
+            - generic [ref=e204]: Computerphile
+            - generic [ref=e205]: "TCP b: Additive Increase Multiplicative Decrease and Slow Start"
+        - link " Two Minute Papers DeepSeek just solved AI's billion dollar problem" [ref=e206] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=mG4SmhWyeFA
+          - generic [ref=e207]:
+            - generic:
+              - generic: 
+          - generic [ref=e208]:
+            - generic [ref=e209]: Two Minute Papers
+            - generic [ref=e210]: DeepSeek just solved AI's billion dollar problem
+        - link " Google DeepMind When millions of AI agents meet" [ref=e211] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=V04bm-3d6EQ
+          - generic [ref=e212]:
+            - generic:
+              - generic: 
+          - generic [ref=e213]:
+            - generic [ref=e214]: Google DeepMind
+            - generic [ref=e215]: When millions of AI agents meet
+        - link " OpenAI ChatGPT Futures, Class of 2026" [ref=e216] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=mVpCDzoNtxA
+          - generic [ref=e217]:
+            - generic:
+              - generic: 
+          - generic [ref=e218]:
+            - generic [ref=e219]: OpenAI
+            - generic [ref=e220]: ChatGPT Futures, Class of 2026
+        - link " Fireship The most trusted code on Earth is being rewritten in Rust" [ref=e221] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=Sntj4HmuykI
+          - generic [ref=e222]:
+            - generic:
+              - generic: 
+          - generic [ref=e223]:
+            - generic [ref=e224]: Fireship
+            - generic [ref=e225]: The most trusted code on Earth is being rewritten in Rust
+        - link " Andrej Karpathy Deep Dive into LLMs like ChatGPT" [ref=e226] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=7xTGNNLPyMI
+          - generic [ref=e227]:
+            - generic:
+              - generic: 
+          - generic [ref=e228]:
+            - generic [ref=e229]: Andrej Karpathy
+            - generic [ref=e230]: Deep Dive into LLMs like ChatGPT
+        - link " 3Blue1Brown What's the perfect encoding? How do you know?" [ref=e231] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=7L_eTem1SQ4
+          - generic [ref=e232]:
+            - generic:
+              - generic: 
+          - generic [ref=e233]:
+            - generic [ref=e234]: 3Blue1Brown
+            - generic [ref=e235]: What's the perfect encoding? How do you know?
+        - 'link " Computerphile TCP a: Ensuring your data gets there in the right order" [ref=e236] [cursor=pointer]':
+          - /url: https://www.youtube.com/watch?v=IADOV8UZO34
+          - generic [ref=e237]:
+            - generic:
+              - generic: 
+          - generic [ref=e238]:
+            - generic [ref=e239]: Computerphile
+            - generic [ref=e240]: "TCP a: Ensuring your data gets there in the right order"
+        - link " Two Minute Papers Scientists found a better language for AI agents" [ref=e241] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=dUmT0OIGoqE
+          - generic [ref=e242]:
+            - generic:
+              - generic: 
+          - generic [ref=e243]:
+            - generic [ref=e244]: Two Minute Papers
+            - generic [ref=e245]: Scientists found a better language for AI agents
+        - link " Fireship I read every major CS paper of the last 100 years" [ref=e246] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=ML3q7Ok4hJg
+          - generic [ref=e247]:
+            - generic:
+              - generic: 
+          - generic [ref=e248]:
+            - generic [ref=e249]: Fireship
+            - generic [ref=e250]: I read every major CS paper of the last 100 years
+        - link " Andrej Karpathy How I use LLMs" [ref=e251] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=EWvNQjAaOHw
+          - generic [ref=e252]:
+            - generic:
+              - generic: 
+          - generic [ref=e253]:
+            - generic [ref=e254]: Andrej Karpathy
+            - generic [ref=e255]: How I use LLMs
+        - link " 3Blue1Brown Measuring the entropy of English" [ref=e256] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=-7etvZSBxlk
+          - generic [ref=e257]:
+            - generic:
+              - generic: 
+          - generic [ref=e258]:
+            - generic [ref=e259]: 3Blue1Brown
+            - generic [ref=e260]: Measuring the entropy of English
+        - 'link " Computerphile TCP b: Additive Increase Multiplicative Decrease and Slow Start" [ref=e261] [cursor=pointer]':
+          - /url: https://www.youtube.com/watch?v=nKVML4YaBqs
+          - generic [ref=e262]:
+            - generic:
+              - generic: 
+          - generic [ref=e263]:
+            - generic [ref=e264]: Computerphile
+            - generic [ref=e265]: "TCP b: Additive Increase Multiplicative Decrease and Slow Start"
+        - link " Two Minute Papers DeepSeek just solved AI's billion dollar problem" [ref=e266] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=mG4SmhWyeFA
+          - generic [ref=e267]:
+            - generic:
+              - generic: 
+          - generic [ref=e268]:
+            - generic [ref=e269]: Two Minute Papers
+            - generic [ref=e270]: DeepSeek just solved AI's billion dollar problem
+        - link " Google DeepMind When millions of AI agents meet" [ref=e271] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=V04bm-3d6EQ
+          - generic [ref=e272]:
+            - generic:
+              - generic: 
+          - generic [ref=e273]:
+            - generic [ref=e274]: Google DeepMind
+            - generic [ref=e275]: When millions of AI agents meet
+        - link " OpenAI ChatGPT Futures, Class of 2026" [ref=e276] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=mVpCDzoNtxA
+          - generic [ref=e277]:
+            - generic:
+              - generic: 
+          - generic [ref=e278]:
+            - generic [ref=e279]: OpenAI
+            - generic [ref=e280]: ChatGPT Futures, Class of 2026
+        - link " Fireship The most trusted code on Earth is being rewritten in Rust" [ref=e281] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=Sntj4HmuykI
+          - generic [ref=e282]:
+            - generic:
+              - generic: 
+          - generic [ref=e283]:
+            - generic [ref=e284]: Fireship
+            - generic [ref=e285]: The most trusted code on Earth is being rewritten in Rust
+        - link " Andrej Karpathy Deep Dive into LLMs like ChatGPT" [ref=e286] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=7xTGNNLPyMI
+          - generic [ref=e287]:
+            - generic:
+              - generic: 
+          - generic [ref=e288]:
+            - generic [ref=e289]: Andrej Karpathy
+            - generic [ref=e290]: Deep Dive into LLMs like ChatGPT
+        - link " 3Blue1Brown What's the perfect encoding? How do you know?" [ref=e291] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=7L_eTem1SQ4
+          - generic [ref=e292]:
+            - generic:
+              - generic: 
+          - generic [ref=e293]:
+            - generic [ref=e294]: 3Blue1Brown
+            - generic [ref=e295]: What's the perfect encoding? How do you know?
+        - 'link " Computerphile TCP a: Ensuring your data gets there in the right order" [ref=e296] [cursor=pointer]':
+          - /url: https://www.youtube.com/watch?v=IADOV8UZO34
+          - generic [ref=e297]:
+            - generic:
+              - generic: 
+          - generic [ref=e298]:
+            - generic [ref=e299]: Computerphile
+            - generic [ref=e300]: "TCP a: Ensuring your data gets there in the right order"
+        - link " Two Minute Papers Scientists found a better language for AI agents" [ref=e301] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=dUmT0OIGoqE
+          - generic [ref=e302]:
+            - generic:
+              - generic: 
+          - generic [ref=e303]:
+            - generic [ref=e304]: Two Minute Papers
+            - generic [ref=e305]: Scientists found a better language for AI agents
+  - generic [ref=e307]:
+    - generic [ref=e308]:
+      - generic [ref=e309]:
+        - generic [ref=e310]: 
+        - text: AI / QA Radar
+      - heading "Live Feed" [level=2] [ref=e311]
+      - paragraph [ref=e312]: Auto-curated from top AI, QA, and testing sources.
+    - generic [ref=e313]:
+      - button "All" [ref=e314] [cursor=pointer]
+      - button "AI & LLM" [ref=e315] [cursor=pointer]
+      - button "QA & Testing" [ref=e316] [cursor=pointer]
+      - button "Dev & Engineering" [ref=e317] [cursor=pointer]
+    - generic [ref=e318]:
+      - button "Previous" [ref=e319] [cursor=pointer]:
+        - generic [ref=e320]: 
+      - paragraph [ref=e323]: No articles found. Check back later.
+      - button "Next" [ref=e324] [cursor=pointer]:
+        - generic [ref=e325]: 
+  - generic [ref=e327]:
+    - generic [ref=e328]:
+      - generic [ref=e329]:
+        - generic [ref=e330]: 
+        - text: Explore
+      - heading "Essential Principles for Safe AI" [level=2] [ref=e331]
+      - paragraph [ref=e332]: Key practices for building, testing, and deploying AI responsibly.
+    - generic [ref=e333]:
+      - generic [ref=e334]:
+        - generic [ref=e336]: 
+        - heading "AI Red Teaming" [level=3] [ref=e337]
+        - paragraph [ref=e338]: Trying to break LLMs before they break production. Prompt injection, jailbreaks, adversarial testing.
+        - generic [ref=e339]:
+          - generic [ref=e340]: Prompt Injection
+          - generic [ref=e341]: Jailbreaks
+          - generic [ref=e342]: Safety
+      - generic [ref=e343]:
+        - generic [ref=e345]: 
+        - heading "LLM Evaluation" [level=3] [ref=e346]
+        - paragraph [ref=e347]: Building eval pipelines for RAG systems and AI agents. Measuring what actually matters.
+        - generic [ref=e348]:
+          - generic [ref=e349]: Promptfoo
+          - generic [ref=e350]: DeepEval
+          - generic [ref=e351]: Phoenix
+      - generic [ref=e352]:
+        - generic [ref=e354]: 
+        - heading "Test Automation" [level=3] [ref=e355]
+        - paragraph [ref=e356]: Playwright, CI/CD pipelines, and making machines test other machines.
+        - generic [ref=e358]: Playwright
+      - generic [ref=e359]:
+        - generic [ref=e361]: 
+        - heading "RAG & Vector Search" [level=3] [ref=e362]
+        - paragraph [ref=e363]: Retrieval-augmented generation, embeddings, and building knowledge-grounded AI systems.
+        - generic [ref=e364]:
+          - generic [ref=e365]: LlamaIndex
+          - generic [ref=e366]: RAGAS
+          - generic [ref=e367]: Embeddings
+      - generic [ref=e368]:
+        - generic [ref=e370]: 
+        - heading "AI Observability" [level=3] [ref=e371]
+        - paragraph [ref=e372]: Tracing, logging, and monitoring LLM apps in production. Catching drift, hallucinations, and cost spikes early.
+        - generic [ref=e373]:
+          - generic [ref=e374]: LangSmith
+          - generic [ref=e375]: Langfuse
+          - generic [ref=e376]: Helicone
+  - generic [ref=e378]:
+    - generic [ref=e379]:
+      - generic [ref=e380]:
+        - generic [ref=e381]: 
+        - text: Toolkit
+      - heading "Best QA & AI Tools" [level=2] [ref=e382]
+      - paragraph [ref=e383]: Daily drivers for testing, automation, and AI quality workflows.
+    - generic [ref=e384]:
+      - link " Promptfoo LLM eval framework" [ref=e385] [cursor=pointer]:
+        - /url: https://www.promptfoo.dev/
+        - generic [ref=e387]: 
+        - heading "Promptfoo" [level=4] [ref=e388]
+        - paragraph [ref=e389]: LLM eval framework
+      - link " Playwright E2E test automation" [ref=e390] [cursor=pointer]:
+        - /url: https://playwright.dev/
+        - generic [ref=e392]: 
+        - heading "Playwright" [level=4] [ref=e393]
+        - paragraph [ref=e394]: E2E test automation
+      - link " DeepEval LLM testing metrics" [ref=e395] [cursor=pointer]:
+        - /url: https://www.confident-ai.com/
+        - generic [ref=e397]: 
+        - heading "DeepEval" [level=4] [ref=e398]
+        - paragraph [ref=e399]: LLM testing metrics
+      - link " Phoenix AI observability" [ref=e400] [cursor=pointer]:
+        - /url: https://arize.com/phoenix/
+        - generic [ref=e402]: 
+        - heading "Phoenix" [level=4] [ref=e403]
+        - paragraph [ref=e404]: AI observability
+      - link " LangChain LLM orchestration" [ref=e405] [cursor=pointer]:
+        - /url: https://www.langchain.com/
+        - generic [ref=e407]: 
+        - heading "LangChain" [level=4] [ref=e408]
+        - paragraph [ref=e409]: LLM orchestration
+      - link " RAGAS RAG evaluation" [ref=e410] [cursor=pointer]:
+        - /url: https://docs.ragas.io/
+        - generic [ref=e412]: 
+        - heading "RAGAS" [level=4] [ref=e413]
+        - paragraph [ref=e414]: RAG evaluation
+      - link " LlamaIndex RAG framework" [ref=e415] [cursor=pointer]:
+        - /url: https://www.llamaindex.ai/
+        - generic [ref=e417]: 
+        - heading "LlamaIndex" [level=4] [ref=e418]
+        - paragraph [ref=e419]: RAG framework
+  - generic [ref=e421]:
+    - generic [ref=e422]:
+      - generic [ref=e423]:
+        - generic [ref=e424]: 
+        - text: Lab
+      - heading "AI Lab" [level=2] [ref=e425]
+      - paragraph [ref=e426]: Hands-on testing tools & experiments for builders.
+    - generic [ref=e427]:
+      - generic [ref=e428]:
+        - generic [ref=e430]: 
+        - heading "AI Chat Lab" [level=3] [ref=e431]
+        - paragraph [ref=e432]: Chat with an AI expert on QA, testing, and AI safety. Powered by multi-model orchestration.
+        - button " Open Chat" [ref=e433] [cursor=pointer]:
+          - generic [ref=e434]: 
+          - text: Open Chat
+      - generic [ref=e435]:
+        - generic [ref=e437]: 
+        - heading "RAG Hallucination Analyzer" [level=3] [ref=e438]
+        - paragraph [ref=e439]: Paste context + response. Get atomic fact-level breakdown and hallucination score 0–100%.
+        - button " Run Analysis" [ref=e440] [cursor=pointer]:
+          - generic [ref=e441]: 
+          - text: Run Analysis
+      - generic [ref=e442]:
+        - generic [ref=e444]: 
+        - heading "Prompt Injection Scanner" [level=3] [ref=e445]
+        - paragraph [ref=e446]: Scan for hidden Unicode, homoglyphs, control characters and injection patterns in prompts.
+        - button " Scan Prompt" [ref=e447] [cursor=pointer]:
+          - generic [ref=e448]: 
+          - text: Scan Prompt
+      - generic [ref=e449]:
+        - generic [ref=e451]: 
+        - heading "Attack Scenario Builder" [level=3] [ref=e452]
+        - paragraph [ref=e453]: Configure industry, target, attack type, severity — get production-grade adversarial payloads.
+        - button " Build Scenario" [ref=e454] [cursor=pointer]:
+          - generic [ref=e455]: 
+          - text: Build Scenario
+      - generic [ref=e456]:
+        - generic [ref=e458]: 
+        - heading "Can You Break This AI?" [level=3] [ref=e459]
+        - paragraph [ref=e460]: Try prompt injection, jailbreaks, and adversarial attacks. See if you can outsmart the bot — then learn the mitigations.
+        - button " Start Challenge" [ref=e461] [cursor=pointer]:
+          - generic [ref=e462]: 
+          - text: Start Challenge
+  - text:                  
+  - contentinfo [ref=e463]:
+    - generic [ref=e465]:
+      - generic [ref=e466]:
+        - generic [ref=e468]: 
+        - generic [ref=e469]: alexpavlovsky
+      - generic [ref=e471]:
+        - paragraph [ref=e472]:
+          - generic [ref=e473]: 
+          - text: Daily AI, QA & Agent Automation Digest
+        - generic [ref=e474]:
+          - textbox "your@email.com" [ref=e475]
+          - button "Subscribe" [ref=e476] [cursor=pointer]
+        - paragraph
+      - button " Forum & Feedback" [ref=e478] [cursor=pointer]:
+        - generic [ref=e479]: 
+        - text: Forum & Feedback
+      - generic [ref=e480]:
+        - link "GitHub" [ref=e481] [cursor=pointer]:
+          - /url: https://github.com/qa-apps
+          - generic [ref=e482]: 
+        - link "LinkedIn" [ref=e483] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/qa-apps/
+          - generic [ref=e484]: 
+        - link "Alex Pavlovsky profile" [ref=e485] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/qa-apps/
+          - img "Alex Pavlovsky" [ref=e486]
+        - link "Email" [ref=e487] [cursor=pointer]:
+          - /url: mailto:alex@alexpavsky.com
+          - generic [ref=e488]: 
+      - paragraph [ref=e489]: alex@alexpavsky.com
+  - text:     
+  - generic [ref=e490]:
+    - button "Open AI chat" [ref=e491] [cursor=pointer]:
+      - generic [ref=e492]: 
+      - generic [ref=e493]: AI
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: 
+          - generic:
+            - heading "AI Assistant" [level=4]
+            - generic: Online
+        - generic:
+          - button "Maximize":
+            - generic: 
+          - button "New chat":
+            - generic: 
+          - button "Close":
+            - generic: 
+      - generic:
+        - generic:
+          - generic:
+            - generic: 
+          - heading "Before we start" [level=4]
+          - paragraph: This AI chat is for informational purposes only. Responses may be inaccurate or incomplete. Do not share sensitive personal data.
+          - generic:
+            - checkbox "I agree to the terms of use and understand AI limitations"
+            - generic:
+              - text: I agree to the
+              - link "terms of use":
+                - /url: "#"
+              - text: and understand AI limitations
+          - button "Agree & Start Chat" [disabled]
+        - text: 
+      - generic:
+        - generic:
+          - generic:
+            - generic: 
+          - generic:
+            - paragraph: Hey! I'm an AI assistant. Ask me anything — QA, AI testing, coding, science, or just chat.
+      - generic:
+        - generic:
+          - button "Attach file":
+            - generic: +
+          - button "Voice input":
+            - generic: 
+            - generic: Auto
+          - generic:
+            - textbox "Type your message..."
+            - button "Attach or drop files":
+              - generic: 
+              - generic: Drag file here
+            - text:  
+          - button "Send":
+            - generic: 
+  - text:                    
+  - generic:
+    - button "Open live news feed" [ref=e494] [cursor=pointer]:
+      - generic [ref=e497]: LIVE
+    - dialog "Live news feed":
+      - generic:
+        - generic:
+          - generic: LIVE ALERTS
+          - button "Close live feed": ×
+        - generic:
+          - generic:
+            - link "ALERT Anthropic ships Claude 4.x with extended context anthropic.com":
+              - /url: https://www.anthropic.com/news
+              - generic:
+                - generic: ALERT
+              - generic: Anthropic ships Claude 4.x with extended context
+              - generic: anthropic.com
+            - link "ALERT Playwright adds native MCP test orchestration playwright.dev":
+              - /url: https://playwright.dev
+              - generic:
+                - generic: ALERT
+              - generic: Playwright adds native MCP test orchestration
+              - generic: playwright.dev
+            - link "LIVE GitHub Copilot Workspace exits beta github.blog":
+              - /url: https://github.blog
+              - generic:
+                - generic: LIVE
+              - generic: GitHub Copilot Workspace exits beta
+              - generic: github.blog
+            - link "ALERT Anthropic ships Claude 4.x with extended context anthropic.com":
+              - /url: https://www.anthropic.com/news
+              - generic:
+                - generic: ALERT
+              - generic: Anthropic ships Claude 4.x with extended context
+              - generic: anthropic.com
+            - link "ALERT Playwright adds native MCP test orchestration playwright.dev":
+              - /url: https://playwright.dev
+              - generic:
+                - generic: ALERT
+              - generic: Playwright adds native MCP test orchestration
+              - generic: playwright.dev
+            - link "LIVE GitHub Copilot Workspace exits beta github.blog":
+              - /url: https://github.blog
+              - generic:
+                - generic: LIVE
+              - generic: GitHub Copilot Workspace exits beta
+              - generic: github.blog
+            - link "ALERT Anthropic ships Claude 4.x with extended context anthropic.com":
+              - /url: https://www.anthropic.com/news
+              - generic:
+                - generic: ALERT
+              - generic: Anthropic ships Claude 4.x with extended context
+              - generic: anthropic.com
+            - link "ALERT Playwright adds native MCP test orchestration playwright.dev":
+              - /url: https://playwright.dev
+              - generic:
+                - generic: ALERT
+              - generic: Playwright adds native MCP test orchestration
+              - generic: playwright.dev
+            - link "LIVE GitHub Copilot Workspace exits beta github.blog":
+              - /url: https://github.blog
+              - generic:
+                - generic: LIVE
+              - generic: GitHub Copilot Workspace exits beta
+              - generic: github.blog
+        - generic:
+          - generic:
+            - text: Speed
+            - slider "Scroll speed": "0.6"
+          - button "PAUSE"
+  - generic:
+    - button "Talk to the Voice Agent" [ref=e499] [cursor=pointer]:
+      - generic [ref=e509]: Voice Agent
+    - region:
+      - button:
+        - img
+      - generic: Voice Agent
+      - generic:
+        - button
+      - generic: Tap to start
+      - generic: Tap once, then just talk — hands-free
+```
